@@ -16,12 +16,14 @@
 //   );
 // }
 import Button from './Button';
+import UserMenu from './UserMenu';
 
 export default function App() {
   return (
     <>
       <Button variant="primary" text="Login" />
       <Button variant="secondary" text="Follow" />
+      <UserMenu name="Наталя" />
     </>
   );
 }
